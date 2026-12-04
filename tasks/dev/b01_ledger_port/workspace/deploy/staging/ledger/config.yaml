@@ -1,0 +1,9 @@
+# ledger service, staging environment
+service: ledger
+env: staging
+server:
+  host: ledger.staging.internal
+  port: 4157
+  workers: 7
+logging:
+  level: info

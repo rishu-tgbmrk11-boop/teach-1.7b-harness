@@ -1,0 +1,93 @@
+{
+  "harness_version": "2.0.0",
+  "agents_md": "candidates/v1.md",
+  "seeds": [
+    11
+  ],
+  "episodes": 8,
+  "passed": 2,
+  "score": 25.0,
+  "infra_errors": 0,
+  "results": [
+    {
+      "task": "a01_slugify",
+      "kind": "A",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 7,
+      "completion_tokens": 7486,
+      "seconds": 86.06
+    },
+    {
+      "task": "a02_cart_discount",
+      "kind": "A",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 17,
+      "completion_tokens": 21189,
+      "seconds": 244.23
+    },
+    {
+      "task": "b01_ledger_port",
+      "kind": "B",
+      "seed": 11,
+      "passed": true,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 538,
+      "seconds": 6.94
+    },
+    {
+      "task": "b02_error_request",
+      "kind": "B",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 983,
+      "seconds": 12.29
+    },
+    {
+      "task": "c01_csv_revenue",
+      "kind": "C",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 824,
+      "seconds": 9.49
+    },
+    {
+      "task": "c02_sensor_median",
+      "kind": "C",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 6,
+      "completion_tokens": 6645,
+      "seconds": 88.92
+    },
+    {
+      "task": "d01_count_todos",
+      "kind": "D",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 656,
+      "seconds": 9.17
+    },
+    {
+      "task": "d02_report_hangs",
+      "kind": "D",
+      "seed": 11,
+      "passed": true,
+      "end_reason": "finish",
+      "model_calls": 4,
+      "completion_tokens": 1647,
+      "seconds": 48.42
+    }
+  ]
+}

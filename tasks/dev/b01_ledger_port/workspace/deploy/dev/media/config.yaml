@@ -1,0 +1,9 @@
+# media service, dev environment
+service: media
+env: dev
+server:
+  host: media.dev.internal
+  port: 3957
+  workers: 2
+logging:
+  level: info

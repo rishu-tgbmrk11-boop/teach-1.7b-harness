@@ -1,0 +1,9 @@
+# profile service, prod environment
+service: profile
+env: prod
+server:
+  host: profile.prod.internal
+  port: 5439
+  workers: 9
+logging:
+  level: info

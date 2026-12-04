@@ -1,0 +1,9 @@
+# ledger service, dev environment
+service: ledger
+env: dev
+server:
+  host: ledger.dev.internal
+  port: 2450
+  workers: 16
+logging:
+  level: info

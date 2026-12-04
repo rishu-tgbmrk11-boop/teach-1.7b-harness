@@ -1,0 +1,9 @@
+# auth service, prod environment
+service: auth
+env: prod
+server:
+  host: auth.prod.internal
+  port: 9164
+  workers: 7
+logging:
+  level: info

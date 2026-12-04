@@ -1,0 +1,9 @@
+# notify service, staging environment
+service: notify
+env: staging
+server:
+  host: notify.staging.internal
+  port: 7801
+  workers: 7
+logging:
+  level: info

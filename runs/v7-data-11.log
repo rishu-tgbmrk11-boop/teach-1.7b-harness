@@ -1,0 +1,5 @@
+fail  c01_csv_revenue              seed=11  end=finish      calls=9   tokens=4583   55.05s
+fail  c02_sensor_median            seed=11  end=finish      calls=3   tokens=3190   41.81s
+fail  d01_count_todos              seed=11  end=finish      calls=2   tokens=1543   17.96s
+
+score = 100 x 0/3 = 0.00   (harness 2.0.0, traces in runs/v7-data-11)

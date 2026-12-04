@@ -1,0 +1,9 @@
+# search service, staging environment
+service: search
+env: staging
+server:
+  host: search.staging.internal
+  port: 4769
+  workers: 9
+logging:
+  level: info

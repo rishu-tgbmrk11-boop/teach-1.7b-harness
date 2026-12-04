@@ -1,0 +1,9 @@
+# profile service, staging environment
+service: profile
+env: staging
+server:
+  host: profile.staging.internal
+  port: 9027
+  workers: 5
+logging:
+  level: info

@@ -1,0 +1,63 @@
+{
+  "harness_version": "2.0.0",
+  "agents_md": "candidates/v3.md",
+  "seeds": [
+    11
+  ],
+  "episodes": 5,
+  "passed": 1,
+  "score": 20.0,
+  "infra_errors": 0,
+  "results": [
+    {
+      "task": "a01_slugify",
+      "kind": "A",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 20,
+      "completion_tokens": 22284,
+      "seconds": 262.39
+    },
+    {
+      "task": "b01_ledger_port",
+      "kind": "B",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 948,
+      "seconds": 11.62
+    },
+    {
+      "task": "b02_error_request",
+      "kind": "B",
+      "seed": 11,
+      "passed": true,
+      "end_reason": "finish",
+      "model_calls": 3,
+      "completion_tokens": 521,
+      "seconds": 5.43
+    },
+    {
+      "task": "c01_csv_revenue",
+      "kind": "C",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 13,
+      "completion_tokens": 14435,
+      "seconds": 175.45
+    },
+    {
+      "task": "d01_count_todos",
+      "kind": "D",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 2422,
+      "seconds": 28.04
+    }
+  ]
+}

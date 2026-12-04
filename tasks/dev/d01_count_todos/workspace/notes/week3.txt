@@ -1,0 +1,29 @@
+note 3.0: nothing to do here
+note 3.1: nothing to do here
+note 3.2: nothing to do here
+note 3.3: nothing to do here
+note 3.4: nothing to do here
+note 3.5: nothing to do here
+note 3.6: nothing to do here
+note 3.7: nothing to do here
+note 3.8: nothing to do here
+note 3.9: nothing to do here
+note 3.10: nothing to do here
+note 3.11: nothing to do here
+note 3.12: nothing to do here
+TODO: item 3.13
+note 3.14: nothing to do here
+note 3.15: nothing to do here
+note 3.16: nothing to do here
+note 3.17: nothing to do here
+note 3.18: nothing to do here
+note 3.19: nothing to do here
+note 3.20: nothing to do here
+note 3.21: nothing to do here
+TODO: item 3.22
+TODO: item 3.23
+note 3.24: nothing to do here
+note 3.25: nothing to do here
+note 3.26: nothing to do here
+note 3.27: nothing to do here
+note 3.28: nothing to do here

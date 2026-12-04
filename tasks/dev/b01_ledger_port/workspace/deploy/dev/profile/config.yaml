@@ -1,0 +1,9 @@
+# profile service, dev environment
+service: profile
+env: dev
+server:
+  host: profile.dev.internal
+  port: 3206
+  workers: 15
+logging:
+  level: info

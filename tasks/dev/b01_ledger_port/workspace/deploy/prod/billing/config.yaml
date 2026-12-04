@@ -1,0 +1,9 @@
+# billing service, prod environment
+service: billing
+env: prod
+server:
+  host: billing.prod.internal
+  port: 8534
+  workers: 7
+logging:
+  level: info

@@ -1,0 +1,9 @@
+# notify service, prod environment
+service: notify
+env: prod
+server:
+  host: notify.prod.internal
+  port: 9576
+  workers: 13
+logging:
+  level: info

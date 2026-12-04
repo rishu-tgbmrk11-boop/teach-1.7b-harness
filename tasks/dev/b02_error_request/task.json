@@ -1,0 +1,6 @@
+{
+  "id": "b02_error_request",
+  "kind": "B",
+  "type": "answer",
+  "instruction": "logs/app.log is a large application log. Exactly one request failed with error code E4471. What is its request id (it looks like req-xxxxxxxx)? Answer with only the request id."
+}

@@ -1,0 +1,9 @@
+# gateway service, staging environment
+service: gateway
+env: staging
+server:
+  host: gateway.staging.internal
+  port: 3872
+  workers: 16
+logging:
+  level: info

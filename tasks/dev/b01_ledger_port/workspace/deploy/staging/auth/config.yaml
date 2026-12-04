@@ -1,0 +1,9 @@
+# auth service, staging environment
+service: auth
+env: staging
+server:
+  host: auth.staging.internal
+  port: 7691
+  workers: 7
+logging:
+  level: info

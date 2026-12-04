@@ -1,0 +1,43 @@
+{
+  "harness_version": "2.0.0",
+  "agents_md": "candidates/v7.md",
+  "seeds": [
+    11
+  ],
+  "episodes": 3,
+  "passed": 0,
+  "score": 0.0,
+  "infra_errors": 0,
+  "results": [
+    {
+      "task": "c01_csv_revenue",
+      "kind": "C",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 9,
+      "completion_tokens": 4583,
+      "seconds": 55.05
+    },
+    {
+      "task": "c02_sensor_median",
+      "kind": "C",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 3,
+      "completion_tokens": 3190,
+      "seconds": 41.81
+    },
+    {
+      "task": "d01_count_todos",
+      "kind": "D",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 1543,
+      "seconds": 17.96
+    }
+  ]
+}

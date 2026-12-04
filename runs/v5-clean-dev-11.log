@@ -1,0 +1,10 @@
+fail  a01_slugify                  seed=11  end=max_calls   calls=25  tokens=10289  132.5s
+fail  a02_cart_discount            seed=11  end=finish      calls=6   tokens=5723   63.7s
+fail  b01_ledger_port              seed=11  end=max_calls   calls=25  tokens=4321   48.89s
+PASS  b02_error_request            seed=11  end=finish      calls=2   tokens=444    4.87s
+fail  c01_csv_revenue              seed=11  end=max_calls   calls=25  tokens=6892   91.76s
+fail  c02_sensor_median            seed=11  end=finish      calls=17  tokens=19755  313.39s
+PASS  d01_count_todos              seed=11  end=finish      calls=5   tokens=3014   54.02s
+PASS  d02_report_hangs             seed=11  end=finish      calls=2   tokens=2119   23.89s
+
+score = 100 x 3/8 = 37.50   (harness 2.0.0, traces in runs/v5-clean-dev-11)

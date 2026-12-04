@@ -1,0 +1,6 @@
+fail  a01_slugify                  seed=11  end=finish      calls=22  tokens=17849  222.88s
+PASS  b01_ledger_port              seed=11  end=finish      calls=3   tokens=551    6.56s
+fail  c01_csv_revenue              seed=11  end=finish      calls=15  tokens=17355  225.79s
+fail  d01_count_todos              seed=11  end=finish      calls=2   tokens=2274   29.86s
+
+score = 100 x 1/4 = 25.00   (harness 2.0.0, traces in runs/v11-screen-11)

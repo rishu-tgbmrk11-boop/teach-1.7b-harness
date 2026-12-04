@@ -1,0 +1,9 @@
+# search service, dev environment
+service: search
+env: dev
+server:
+  host: search.dev.internal
+  port: 8029
+  workers: 2
+logging:
+  level: info

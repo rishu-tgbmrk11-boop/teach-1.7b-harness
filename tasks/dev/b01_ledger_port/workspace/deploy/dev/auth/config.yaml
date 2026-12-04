@@ -1,0 +1,9 @@
+# auth service, dev environment
+service: auth
+env: dev
+server:
+  host: auth.dev.internal
+  port: 9907
+  workers: 5
+logging:
+  level: info

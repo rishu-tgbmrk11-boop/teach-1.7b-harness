@@ -1,0 +1,9 @@
+# ledger service, prod environment
+service: ledger
+env: prod
+server:
+  host: ledger.prod.internal
+  port: 3895
+  workers: 11
+logging:
+  level: info

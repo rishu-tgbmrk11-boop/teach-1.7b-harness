@@ -1,0 +1,6 @@
+{
+  "id": "c02_sensor_median",
+  "kind": "C",
+  "type": "answer",
+  "instruction": "data/readings.json holds temperature readings from many sensors. Some readings are null (sensor offline). What is the median temp_c of sensor S-17, ignoring null readings? Answer with only the number, rounded to 2 decimal places."
+}

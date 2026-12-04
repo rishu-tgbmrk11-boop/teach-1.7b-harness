@@ -1,0 +1,9 @@
+# search service, prod environment
+service: search
+env: prod
+server:
+  host: search.prod.internal
+  port: 3830
+  workers: 6
+logging:
+  level: info

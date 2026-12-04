@@ -1,0 +1,13 @@
+Benchmark runs (seed 11, official teach-1.7b, Docker sandbox for v5-clean and v6). Source: runs/*/results.json
+
+baseline-smoke-11 | AGENTS.md | 1 / 1 | PASS b01_ledger_port
+v1-dev-11 | candidates/v1.md | 2 / 8 | fail a01_slugify, fail a02_cart_discount, PASS b01_ledger_port, fail b02_error_request, fail c01_csv_revenue, fail c02_sensor_median, fail d01_count_todos, PASS d02_report_hangs
+v1-smoke-11 | candidates/v1.md | 1 / 1 | PASS b01_ledger_port
+v2-target-11 | candidates/v2.md | 1 / 5 | fail a01_slugify, fail b01_ledger_port, PASS b02_error_request, fail c01_csv_revenue, fail d01_count_todos
+v3-target-11 | candidates/v3.md | 1 / 5 | fail a01_slugify, fail b01_ledger_port, PASS b02_error_request, fail c01_csv_revenue, fail d01_count_todos
+v4-gate-11 | candidates/v4.md | 0 / 2 | fail b01_ledger_port, fail d01_count_todos
+v5-clean-dev-11 | candidates/v5-clean.md | 3 / 8 | fail a01_slugify, fail a02_cart_discount, fail b01_ledger_port, PASS b02_error_request, fail c01_csv_revenue, fail c02_sensor_median, PASS d01_count_todos, PASS d02_report_hangs
+v5-final-dev-11 | stopped early, no results.json
+v6-dev-11 | candidates/v6.md | 2 / 8 | fail a01_slugify, fail a02_cart_discount, fail b01_ledger_port, PASS b02_error_request, fail c01_csv_revenue, fail c02_sensor_median, fail d01_count_todos, PASS d02_report_hangs
+
+Selected: candidates/v5-final.md (= v5-clean with two example numbers replaced) -> submission/AGENTS.md

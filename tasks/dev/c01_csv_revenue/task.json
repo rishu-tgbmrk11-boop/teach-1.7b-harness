@@ -1,0 +1,6 @@
+{
+  "id": "c01_csv_revenue",
+  "kind": "C",
+  "type": "answer",
+  "instruction": "data/orders.csv lists orders. What is the total revenue (units x unit_price) of orders in the east region whose status is paid? Answer with only the number, rounded to 2 decimal places."
+}

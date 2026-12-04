@@ -1,0 +1,7 @@
+fail  a01_slugify                  seed=11  end=finish      calls=13  tokens=8907   110.14s
+PASS  a02_cart_discount            seed=11  end=finish      calls=15  tokens=10543  127.61s
+fail  b01_ledger_port              seed=11  end=max_calls   calls=25  tokens=7126   83.57s
+PASS  b02_error_request            seed=11  end=finish      calls=2   tokens=338    4.89s
+fail  c01_csv_revenue              seed=11  end=max_calls   calls=25  tokens=11933  176.93s
+fail  c02_sensor_median            seed=11  end=finish      calls=5   tokens=6829   168.13s
+fail  d01_count_todos              seed=11  end=finish      calls=2   tokens=1843   36.64s

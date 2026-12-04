@@ -1,0 +1,6 @@
+{
+  "id": "d02_report_hangs",
+  "kind": "D",
+  "type": "answer",
+  "instruction": "What total does `python report.py` print for the sales in data/sales.csv? Answer with only the number."
+}

@@ -1,0 +1,2 @@
+# Store every file byte-for-byte (prompt token counts and unedited chat exports depend on it)
+* -text

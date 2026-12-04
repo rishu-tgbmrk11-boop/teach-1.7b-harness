@@ -1,0 +1,93 @@
+{
+  "harness_version": "2.0.0",
+  "agents_md": "candidates/v5-clean.md",
+  "seeds": [
+    11
+  ],
+  "episodes": 8,
+  "passed": 3,
+  "score": 37.5,
+  "infra_errors": 0,
+  "results": [
+    {
+      "task": "a01_slugify",
+      "kind": "A",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "max_calls",
+      "model_calls": 25,
+      "completion_tokens": 10289,
+      "seconds": 132.5
+    },
+    {
+      "task": "a02_cart_discount",
+      "kind": "A",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 6,
+      "completion_tokens": 5723,
+      "seconds": 63.7
+    },
+    {
+      "task": "b01_ledger_port",
+      "kind": "B",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "max_calls",
+      "model_calls": 25,
+      "completion_tokens": 4321,
+      "seconds": 48.89
+    },
+    {
+      "task": "b02_error_request",
+      "kind": "B",
+      "seed": 11,
+      "passed": true,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 444,
+      "seconds": 4.87
+    },
+    {
+      "task": "c01_csv_revenue",
+      "kind": "C",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "max_calls",
+      "model_calls": 25,
+      "completion_tokens": 6892,
+      "seconds": 91.76
+    },
+    {
+      "task": "c02_sensor_median",
+      "kind": "C",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "finish",
+      "model_calls": 17,
+      "completion_tokens": 19755,
+      "seconds": 313.39
+    },
+    {
+      "task": "d01_count_todos",
+      "kind": "D",
+      "seed": 11,
+      "passed": true,
+      "end_reason": "finish",
+      "model_calls": 5,
+      "completion_tokens": 3014,
+      "seconds": 54.02
+    },
+    {
+      "task": "d02_report_hangs",
+      "kind": "D",
+      "seed": 11,
+      "passed": true,
+      "end_reason": "finish",
+      "model_calls": 2,
+      "completion_tokens": 2119,
+      "seconds": 23.89
+    }
+  ]
+}

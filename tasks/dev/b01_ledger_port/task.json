@@ -1,0 +1,6 @@
+{
+  "id": "b01_ledger_port",
+  "kind": "B",
+  "type": "answer",
+  "instruction": "Which port does the ledger service listen on in the prod environment? Answer with only the port number."
+}

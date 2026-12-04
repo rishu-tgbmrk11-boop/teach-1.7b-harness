@@ -1,0 +1,9 @@
+# media service, prod environment
+service: media
+env: prod
+server:
+  host: media.prod.internal
+  port: 6189
+  workers: 8
+logging:
+  level: info

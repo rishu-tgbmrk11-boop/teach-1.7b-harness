@@ -1,0 +1,5 @@
+# ledger prod, OLD (replaced 2026-10-01, do not use)
+service: ledger
+env: prod
+server:
+  port: 7001

@@ -1,0 +1,9 @@
+# media service, staging environment
+service: media
+env: staging
+server:
+  host: media.staging.internal
+  port: 4298
+  workers: 8
+logging:
+  level: info

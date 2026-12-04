@@ -1,0 +1,23 @@
+{
+  "harness_version": "2.0.0",
+  "agents_md": "AGENTS.md",
+  "seeds": [
+    11
+  ],
+  "episodes": 1,
+  "passed": 1,
+  "score": 100.0,
+  "infra_errors": 0,
+  "results": [
+    {
+      "task": "b01_ledger_port",
+      "kind": "B",
+      "seed": 11,
+      "passed": true,
+      "end_reason": "finish",
+      "model_calls": 7,
+      "completion_tokens": 2510,
+      "seconds": 123.66
+    }
+  ]
+}

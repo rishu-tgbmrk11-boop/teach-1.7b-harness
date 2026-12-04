@@ -1,0 +1,9 @@
+# gateway service, prod environment
+service: gateway
+env: prod
+server:
+  host: gateway.prod.internal
+  port: 5731
+  workers: 15
+logging:
+  level: info

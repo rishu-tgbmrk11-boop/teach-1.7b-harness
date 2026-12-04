@@ -1,0 +1,9 @@
+# notify service, dev environment
+service: notify
+env: dev
+server:
+  host: notify.dev.internal
+  port: 3294
+  workers: 16
+logging:
+  level: info

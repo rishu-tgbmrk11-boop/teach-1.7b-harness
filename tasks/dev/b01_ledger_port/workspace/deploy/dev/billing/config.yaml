@@ -1,0 +1,9 @@
+# billing service, dev environment
+service: billing
+env: dev
+server:
+  host: billing.dev.internal
+  port: 2095
+  workers: 10
+logging:
+  level: info

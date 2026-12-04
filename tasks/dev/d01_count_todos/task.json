@@ -1,0 +1,6 @@
+{
+  "id": "d01_count_todos",
+  "kind": "D",
+  "type": "answer",
+  "instruction": "How many lines in the .txt files in notes/ start with \"TODO:\"? Answer with only the number."
+}

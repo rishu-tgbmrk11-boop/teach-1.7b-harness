@@ -1,0 +1,33 @@
+{
+  "harness_version": "2.0.0",
+  "agents_md": "candidates/v4.md",
+  "seeds": [
+    11
+  ],
+  "episodes": 2,
+  "passed": 0,
+  "score": 0.0,
+  "infra_errors": 0,
+  "results": [
+    {
+      "task": "b01_ledger_port",
+      "kind": "B",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "max_calls",
+      "model_calls": 25,
+      "completion_tokens": 8201,
+      "seconds": 129.63
+    },
+    {
+      "task": "d01_count_todos",
+      "kind": "D",
+      "seed": 11,
+      "passed": false,
+      "end_reason": "max_calls",
+      "model_calls": 25,
+      "completion_tokens": 5470,
+      "seconds": 61.79
+    }
+  ]
+}

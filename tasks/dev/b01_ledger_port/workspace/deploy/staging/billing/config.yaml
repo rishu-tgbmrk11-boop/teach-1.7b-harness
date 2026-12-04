@@ -1,0 +1,9 @@
+# billing service, staging environment
+service: billing
+env: staging
+server:
+  host: billing.staging.internal
+  port: 3963
+  workers: 3
+logging:
+  level: info

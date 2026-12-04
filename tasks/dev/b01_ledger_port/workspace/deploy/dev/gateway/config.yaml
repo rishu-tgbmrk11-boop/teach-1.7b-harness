@@ -1,0 +1,9 @@
+# gateway service, dev environment
+service: gateway
+env: dev
+server:
+  host: gateway.dev.internal
+  port: 8593
+  workers: 12
+logging:
+  level: info

@@ -1,0 +1,6 @@
+{
+  "id": "a01_slugify",
+  "kind": "A",
+  "type": "state",
+  "instruction": "The tests in tests/ fail. Fix the bug in the textkit package so that all tests pass. Do not change the tests."
+}
